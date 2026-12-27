@@ -1,0 +1,5 @@
+numpy
+scipy
+moderngl
+Pillow
+imageio-ffmpeg

@@ -1,0 +1,6 @@
+{
+  "name": "Formflux Rose",
+  "description": "Real-time animated 3D ASCII rose sculpture faithfully ported from the Formflux procedural engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
