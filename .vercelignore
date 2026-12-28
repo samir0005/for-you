@@ -1,4 +1,4 @@
-.aistudio
-formflux
-.env
-.env.local
+/.aistudio
+/formflux
+/.env
+/.env.local
